@@ -20,7 +20,7 @@ Frontend: HTML, CSS, JavaScript, Bootstrap
 🚀 Cài đặt nhanh
 Clone & Cài đặt:
 
-git clone https://github.com/your-username/restaurant-review-platform.git
+git clone https://github.com/hoangkhoalx2004-byte/WebMXHDanhGia.git
 composer install
 
 Cấu hình:
